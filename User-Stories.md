@@ -23,7 +23,8 @@
 5. Upload a document;
 6. Payment information.
 
-#Payments
+# Payments
+### Payments form: 
 1. Name on Card;
 2. Address;
 3. ZIP;
