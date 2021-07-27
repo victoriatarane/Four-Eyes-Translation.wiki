@@ -4,8 +4,7 @@
 # Place an order:
 * Select a service;
 * Fill out an order form;
-* Upload a document.
-
+* Upload a document;
 * View Order history;
 * Edit an existing order (unless already completed);
 * Delete order (until a cut-off date).
