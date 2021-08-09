@@ -23,11 +23,3 @@
 5. Upload a document;
 6. Payment information.
 
-# Payments
-### Payments form: 
-1. Name on Card;
-2. Address;
-3. ZIP;
-4. Card number;
-5. Expiration date;
-6. CVC
